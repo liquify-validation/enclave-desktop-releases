@@ -2,4 +2,4 @@
 
 Installers for Enclave. The app checks here for updates. Get the latest from [Releases](../../releases/latest).
 
-Latest: V1.14.1
+Latest: V1.14.2
